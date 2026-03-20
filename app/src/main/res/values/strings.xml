@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">My Calculator</string>
+    <string name="error_empty_input">Please enter both numbers</string>
+    <string name="error_invalid_input">Invalid input</string>
+    <string name="error_divide_by_zero">Cannot divide by zero</string>
+    <string name="result_format">Result: %1$.2f</string>
+    <string name="logo_desc">App Logo</string>
+</resources>
